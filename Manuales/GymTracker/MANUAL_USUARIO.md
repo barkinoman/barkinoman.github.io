@@ -148,7 +148,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 
 * **Temporizador de Descanso (dos modos intercambiables):**
   * **Modo Minimalista:** Muestra una barra compacta con la cuenta atrás justo debajo de la serie que acabas de completar. Toca la barra si quieres abrir el panel completo para ajustar el tiempo.
-  * **Bottom Sheet (panel completo):** Permite sumar **+30 segundos**, **Pausar/Reanudar**, elegir tiempos predefinidos (`30s`, `60s`, `90s`, `120s`, `150s`, `180s`), bloquear los controles con el candado o pulsar **Listo** para saltar el descanso. Además, incluye un **botón de ojo (`👁️`)** junto a los chips de tiempos predefinidos para **ocultar o mostrar** dichos chips según prefieras. Si pulsas la **`✕`**, se minimiza al modo minimalista sin detener el reloj.
+  * **Bottom Sheet (panel completo):** Permite sumar **+30 segundos**, **Pausar/Reanudar**, elegir los tiempos predefinidos visibles (`30s`, `60s`, `90s`, `120s`, `150s`, `180s`, configurables individualmente desde *Ajustes → Temporizadores*), bloquear los controles con el candado o pulsar **Listo** para saltar el descanso. Si pulsas la **`✕`**, se minimiza al modo minimalista sin detener el reloj.
 
 <p align="center">
   <img src="assets/screen_descanso_minimalista.jpg" alt="Temporizador en modo minimalista bajo la serie" width="260" />
@@ -179,7 +179,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 * **Pestaña ![Historial](assets/icons/ic_historial.svg) Historial:**
   1. Cambia entre las 3 subpestañas (`1`): **Sesiones** (en vista **Listado** o **Calendario**), **Ejercicios** y **Métricas**.
   2. En **Métricas** (`2`) puedes consultar el **Semáforo de Volumen Semanal (RP)** por grupo muscular: **MV** (Mantenimiento), **MEV** (Mínimo Efectivo), **MAV** (Óptimo) y **MRV** (Máximo Recuperable). Las series `W` de calentamiento se excluyen automáticamente para no distorsionar la fatiga.
-  3. Toca cualquier sesión guardada (`3`) o despliega un ejercicio en **Ejercicios** para revisar su detalle completo. Si una serie tiene nota guardada, verás el **icono naranja de notas** en esa fila: púlsalo para consultar o editar su contenido.
+  3. Toca cualquier sesión guardada (`3`) o despliega un ejercicio en **Ejercicios** (así como en la pestaña **Historia** de la ficha del ejercicio o en el historial rápido del entrenamiento activo) para revisar su detalle completo. Cada serie incluye un **icono de notas** (resaltado en **naranja** cuando ya tiene nota guardada y atenuado cuando está vacía): púlsalo para ver, añadir o editar la nota de esa serie.
 
 <p align="center">
   <img src="assets/mockup_estadisticas.png" alt="Pestaña Estadísticas con filtros y gráficas" width="260" />
@@ -209,7 +209,7 @@ En la pestaña ![Ajustes](assets/icons/ic_ajustes.svg) **Ajustes** (*Configuraci
 | :--- | :--- |
 | **Apariencia** | Alternar entre tema **Oscuro** y **Claro**, y activar o desactivar el **Cambio automático día/noche**. |
 | **Idioma** | Elegir entre **Predeterminado del sistema**, **Español** o **English** al instante, sin reiniciar la app. |
-| **Temporizadores** | Activar el **inicio automático del descanso**, elegir su visualización por defecto (**Bottom sheet** o **Modo minimalista**) y fijar la duración base (`30s` a `180s` o un valor personalizado en segundos). |
+| **Temporizadores** | Activar el **inicio automático del descanso**, elegir su visualización por defecto (**Bottom sheet** o **Modo minimalista**), fijar la duración base (`30s` a `180s` o un valor personalizado en segundos) y pulsar el **icono de ojo (`👁️`) debajo de cada chip de tiempo** para mostrar u ocultar individualmente cada chip en la barra del temporizador de descanso. |
 | **Alertas** | Activar o silenciar el **sonido** y la **vibración** cuando termina el descanso. |
 | **Entrenamiento** | Elegir vista por defecto (**Lista** o **Carrusel**), tarjetas expandidas al iniciar, resumen final, barra **"Tiempo en serie"**, precarga automática de la siguiente serie, **Modo serie activa vertical**, atenuación de ejercicios completados y unidad de peso (**`kg`** / **`lb`**). |
 | **Pantalla e imágenes** | Precarga rápida de imágenes, **Mantener pantalla encendida** *(Pro)* y **Modo inmersivo** (pantalla completa). |
