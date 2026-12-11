@@ -179,7 +179,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 * **Pestaña ![Historial](assets/icons/ic_historial.svg) Historial:**
   1. Cambia entre las 3 subpestañas (`1`): **Sesiones** (en vista **Listado** o **Calendario**), **Ejercicios** y **Métricas**.
   2. En **Métricas** (`2`) puedes consultar el **Semáforo de Volumen Semanal (RP)** por grupo muscular: **MV** (Mantenimiento), **MEV** (Mínimo Efectivo), **MAV** (Óptimo) y **MRV** (Máximo Recuperable). Las series `W` de calentamiento se excluyen automáticamente para no distorsionar la fatiga.
-  3. Toca cualquier sesión guardada (`3`) o despliega un ejercicio en **Ejercicios** (así como en la pestaña **Historia** de la ficha del ejercicio o en el historial rápido del entrenamiento activo) para revisar su detalle completo. Cada serie incluye un **icono de notas** (resaltado en **naranja** cuando ya tiene nota guardada y atenuado cuando está vacía): púlsalo para ver, añadir o editar la nota de esa serie.
+  3. Toca cualquier sesión guardada (`3`) o despliega un ejercicio en **Ejercicios** (así como en la pestaña **Historia** de la ficha del ejercicio o en el historial rápido del entrenamiento activo) para revisar su detalle completo. Cada serie incluye un **icono de notas** (resaltado en **naranja** cuando ya tiene nota guardada y atenuado cuando está vacía) y además **puedes pulsar sobre cualquier fila de serie** para desplegar su **tiempo en serie** y el texto completo de la nota.
 
 <p align="center">
   <img src="assets/mockup_estadisticas.png" alt="Pestaña Estadísticas con filtros y gráficas" width="260" />
@@ -211,7 +211,7 @@ En la pestaña ![Ajustes](assets/icons/ic_ajustes.svg) **Ajustes** (*Configuraci
 | **Idioma** | Elegir entre **Predeterminado del sistema**, **Español** o **English** al instante, sin reiniciar la app. |
 | **Temporizadores** | Activar el **inicio automático del descanso**, elegir su visualización por defecto (**Bottom sheet** o **Modo minimalista**), fijar la duración base (`30s` a `180s` o un valor personalizado en segundos) y pulsar el **icono de ojo (`👁️`) debajo de cada chip de tiempo** para mostrar u ocultar individualmente cada chip en la barra del temporizador de descanso. |
 | **Alertas** | Activar o silenciar el **sonido** y la **vibración** cuando termina el descanso. |
-| **Entrenamiento** | Elegir vista por defecto (**Lista** o **Carrusel**), tarjetas expandidas al iniciar, resumen final, barra **"Tiempo en serie"**, precarga automática de la siguiente serie, **Modo serie activa vertical**, atenuación de ejercicios completados y unidad de peso (**`kg`** / **`lb`**). |
+| **Entrenamiento** | Elegir vista por defecto (**Lista** o **Carrusel**), tarjetas expandidas al iniciar, **ocultar imágenes al iniciar rutina**, resumen final, barra **"Tiempo en serie"**, precarga automática de la siguiente serie, **Modo serie activa vertical**, atenuación de ejercicios completados y unidad de peso (**`kg`** / **`lb`**). |
 | **Pantalla e imágenes** | Precarga rápida de imágenes, **Mantener pantalla encendida** *(Pro)* y **Modo inmersivo** (pantalla completa). |
 
 ### Copias de seguridad, privacidad y borrado de datos
