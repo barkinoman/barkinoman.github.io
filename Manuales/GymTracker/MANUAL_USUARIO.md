@@ -103,7 +103,7 @@ flowchart LR
      * ![Copiar](assets/icons/ic_copiar.svg) **Copiar anterior:** Rellena automáticamente los pesos y repeticiones de tu última sesión (previa confirmación).
      * ![Historial](assets/icons/ic_historial.svg) **Historial del ejercicio:** Muestra tus últimas marcas de ese ejercicio sin salir del entrenamiento.
      * **`+ Serie`:** Añade una serie adicional al ejercicio.
-  4. Toca las celdas de **KG/LB** y **REPS** para introducir tu marca y pulsa el botón ![Completar](assets/icons/ic_check.svg) **OK** (o el botón **`✅`** del teclado numérico) al terminar la serie.
+  4. Toca las celdas de **KG/LB** y **REPS** para introducir tu marca y pulsa el botón ![Completar](assets/icons/ic_check.svg) **OK** (o el botón verde **`✓`** del teclado numérico) al terminar la serie.
 * **Qué ocurre al completar:** La fila se ilumina en verde, se comprueba si has batido un **Récord Personal (PR)**, se guarda el **tiempo en serie** efectivo y se inicia el temporizador de descanso (salvo en series marcadas como `S`).
 
 ![Diálogo de confirmación para precargar datos anteriores](assets/screen_precarga_dialogo.jpg)
@@ -140,7 +140,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 1. **Botón `Discos`** ![Discos](assets/icons/ic_discos.svg) *(en ejercicios con barra)*: Elige el tipo de barra (20 kg, 15 kg, 10 kg o 0 kg) y visualiza qué discos cargar en cada lado. Al pulsar aplicar, el peso se actualiza al instante.
 2. **Botón `1RM`:** Calcula tu repetición máxima estimada y muestra una tabla de equivalencias (1RM a 12RM) y porcentajes (100 % a 50 %); toca cualquier valor para aplicarlo.
 3. **Selector `RPE`:** Elige tu esfuerzo percibido (`6` a `10`); se aplica al instante y aparece como un pequeño indicador sobre la casilla de repeticiones.
-4. **Botones `+` / `−` y `✅`:** Ajustan el valor según el incremento configurado del ejercicio (por ejemplo `±2.5 kg`) o `±1` en repeticiones. El botón **`✅`** confirma y completa directamente la serie activa sin tener que cerrar el teclado; también puedes ocultar el teclado en cualquier momento con el botón **Atrás** de tu teléfono.
+4. **Botones `+` / `−` y `✓`:** Ajustan el valor según el incremento configurado del ejercicio (por ejemplo `±2.5 kg`) o `±1` en repeticiones. El botón verde **`✓`** (igual al de cada serie individual) confirma y completa directamente la serie activa sin tener que cerrar el teclado; también puedes ocultar el teclado en cualquier momento con el botón **Atrás** de tu teléfono.
 
 ---
 
@@ -175,7 +175,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 * **Pestaña ![Estadísticas](assets/icons/ic_estadisticas.svg) Estadísticas:**
   1. Selecciona el rango temporal (`1`) en la parte superior: **Semana**, **1 Mes**, y con **Pro** también **3 Meses** o **Todo**.
   2. Revisa el resumen de sesiones y volumen (`2`), la gráfica de evolución semanal (`3`) y el reparto porcentual por grupo muscular.
-  3. Consulta los paneles adicionales de **Constancia y Rachas** (racha actual y mejor racha semanal), **Densidad y Ejecución** (`kg/min` o `lb/min` y tiempo medio por serie) y la curva de **Progresión 1RM por Ejercicio**.
+  3. Consulta los paneles adicionales de **Constancia y Rachas** (racha actual y mejor racha semanal), **Densidad y Ejecución** (`kg/min` o `lb/min` y tiempo medio por serie), **Progresión por Ejercicio** (**1RM** y **Tonelaje** para todos tus ejercicios con ≥2 sesiones), **Distribución de Repeticiones** (Fuerza `1–5`, Hipertrofia `6–12`, Resistencia `13+`) y **Tiempo Efectivo vs Descanso**.
 
 * **Pestaña ![Historial](assets/icons/ic_historial.svg) Historial:**
   1. Cambia entre las 3 subpestañas (`1`): **Sesiones** (en vista **Listado** o **Calendario**), **Ejercicios** y **Métricas**. En **Sesiones** puedes eliminar una sesión completada con confirmación previa (recalculando automáticamente tus récords).
@@ -211,7 +211,7 @@ En la pestaña ![Ajustes](assets/icons/ic_ajustes.svg) **Ajustes** (*Configuraci
 | **Apariencia** | Alternar entre tema **Oscuro** y **Claro**, y activar o desactivar el **Cambio automático día/noche**. |
 | **Idioma** | Elegir entre **Predeterminado del sistema**, **Español** o **English** al instante, sin reiniciar la app. |
 | **Temporizadores** | Activar el **inicio automático del descanso**, elegir su visualización por defecto (**Bottom sheet** o **Modo minimalista**), fijar la duración base (`30s` a `180s` o un valor personalizado en segundos), activar/ocultar la **barra "Tiempo en serie"** y elegir su tamaño (**Compacta** o **Minimalista**), y pulsar el **icono de ojo (`👁️`) debajo de cada chip de tiempo** para mostrar u ocultar individualmente cada chip en la barra del temporizador de descanso. |
-| **Alertas** | Activar o silenciar el **sonido** y la **vibración** cuando termina el descanso. |
+| **Alertas** | Activar o silenciar el **sonido** y la **vibración** al terminar el descanso, y configurar la **alerta de tiempo en serie** con un sonido distinto al alcanzar los segundos configurados (con botón de prueba). |
 | **Entrenamiento** | Elegir vista por defecto (**Lista** o **Carrusel**), tarjetas expandidas al iniciar, **ocultar imágenes al iniciar rutina**, resumen final, precarga automática de la siguiente serie, **Modo serie activa vertical**, atenuación de ejercicios completados y unidad de peso (**`kg`** / **`lb`**). |
 | **Pantalla e imágenes** | Precarga rápida de imágenes, **Mantener pantalla encendida** *(Pro)* y **Modo inmersivo** (pantalla completa). |
 
