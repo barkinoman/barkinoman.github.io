@@ -97,14 +97,14 @@ flowchart LR
 
 * **Pasos:**
   1. Pulsa **Iniciar** en una rutina (o **`+ Entrenamiento Vacío`** y luego **`+ Añadir Ejercicio a la sesión`**).
-  2. En la barra superior verás el **cronómetro total**, una fina línea naranja de progreso (**barra de ritmo**) que compara tu tiempo con el de la última sesión de esa rutina, el icono ![Descanso](assets/icons/ic_descanso.svg) para abrir el descanso manualmente y el botón para alternar entre **vista Lista** y **vista Carrusel**.
+  2. En la barra superior verás el **cronómetro total**, una fina línea naranja de progreso (**barra de ritmo**) que compara tu tiempo con el de la última sesión de esa rutina, y el botón para alternar entre **vista Lista** y **vista Carrusel**. Además, el **botón flotante en la esquina inferior izquierda** te permite abrir el panel de descanso manualmente sin estorbar al escribir, y el icono de la app en tu escritorio muestra un **globo/badge** con los ejercicios restantes mientras entrenas.
   3. En cada tarjeta de ejercicio puedes usar los botones rápidos:
      * ![Sustituir](assets/icons/ic_swap.svg) **Sustituir:** Cambia el ejercicio por otro equivalente o favorito manteniendo tus series.
      * ![Copiar](assets/icons/ic_copiar.svg) **Copiar anterior:** Rellena automáticamente los pesos y repeticiones de tu última sesión (previa confirmación).
-     * ![Historial](assets/icons/ic_historial.svg) **Historial rápido:** Muestra tus últimas marcas de ese ejercicio sin salir del entrenamiento.
+     * ![Historial](assets/icons/ic_historial.svg) **Historial del ejercicio:** Muestra tus últimas marcas de ese ejercicio sin salir del entrenamiento.
      * **`+ Serie`:** Añade una serie adicional al ejercicio.
-  4. Toca las celdas de **KG/LB** y **REPS** para introducir tu marca y pulsa el botón ![Completar](assets/icons/ic_check.svg) **OK** al terminar la serie.
-* **Qué ocurre al completar:** La fila se ilumina en verde, se comprueba si has batido un **Récord Personal (PR)** y se inicia el temporizador de descanso (salvo en series marcadas como `S`).
+  4. Toca las celdas de **KG/LB** y **REPS** para introducir tu marca y pulsa el botón ![Completar](assets/icons/ic_check.svg) **OK** (o el botón **`✅`** del teclado numérico) al terminar la serie.
+* **Qué ocurre al completar:** La fila se ilumina en verde, se comprueba si has batido un **Récord Personal (PR)**, se guarda el **tiempo en serie** efectivo y se inicia el temporizador de descanso (salvo en series marcadas como `S`).
 
 ![Diálogo de confirmación para precargar datos anteriores](assets/screen_precarga_dialogo.jpg)
 
@@ -140,7 +140,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 1. **Botón `Discos`** ![Discos](assets/icons/ic_discos.svg) *(en ejercicios con barra)*: Elige el tipo de barra (20 kg, 15 kg, 10 kg o 0 kg) y visualiza qué discos cargar en cada lado. Al pulsar aplicar, el peso se actualiza al instante.
 2. **Botón `1RM`:** Calcula tu repetición máxima estimada y muestra una tabla de equivalencias (1RM a 12RM) y porcentajes (100 % a 50 %); toca cualquier valor para aplicarlo.
 3. **Selector `RPE`:** Elige tu esfuerzo percibido (`6` a `10`); se aplica al instante y aparece como un pequeño indicador sobre la casilla de repeticiones.
-4. **Botones `+` / `−` y `Listo`:** Ajustan el valor según el incremento configurado del ejercicio (por ejemplo `±2.5 kg`) o `±1` en repeticiones. También puedes ocultar el teclado en cualquier momento con el botón **Atrás** de tu teléfono.
+4. **Botones `+` / `−` y `✅`:** Ajustan el valor según el incremento configurado del ejercicio (por ejemplo `±2.5 kg`) o `±1` en repeticiones. El botón **`✅`** confirma y completa directamente la serie activa sin tener que cerrar el teclado; también puedes ocultar el teclado en cualquier momento con el botón **Atrás** de tu teléfono.
 
 ---
 
@@ -156,7 +156,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
   <img src="assets/mockup_temporizador_sheet.png" alt="Panel completo Bottom Sheet del temporizador" width="260" />
 </p>
 
-* **Barra "Tiempo en serie":** Al terminar el descanso (o pulsar `Listo`/`Saltar`), aparece bajo la serie pendiente la barra **"Tiempo en serie"** midiendo el tiempo efectivo de ejecución hasta que completes la serie.
+* **Barra "Tiempo en serie":** Al terminar el descanso (o pulsar `Listo`/`Saltar`), aparece bajo la serie pendiente la barra **"Tiempo en serie"** midiendo el tiempo efectivo de ejecución hasta que completes la serie (su duración queda guardada en cada serie). Desde *Ajustes → Temporizadores* puedes elegir su tamaño entre **Compacta** o **Minimalista** (igualada a la barra de descanso).
 
 ![Barra Tiempo en serie bajo la serie pendiente](assets/screen_tiempo_en_serie.jpg)
 
@@ -175,11 +175,12 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
 * **Pestaña ![Estadísticas](assets/icons/ic_estadisticas.svg) Estadísticas:**
   1. Selecciona el rango temporal (`1`) en la parte superior: **Semana**, **1 Mes**, y con **Pro** también **3 Meses** o **Todo**.
   2. Revisa el resumen de sesiones y volumen (`2`), la gráfica de evolución semanal (`3`) y el reparto porcentual por grupo muscular.
+  3. Consulta los paneles adicionales de **Constancia y Rachas** (racha actual y mejor racha semanal), **Densidad y Ejecución** (`kg/min` o `lb/min` y tiempo medio por serie) y la curva de **Progresión 1RM por Ejercicio**.
 
 * **Pestaña ![Historial](assets/icons/ic_historial.svg) Historial:**
-  1. Cambia entre las 3 subpestañas (`1`): **Sesiones** (en vista **Listado** o **Calendario**), **Ejercicios** y **Métricas**.
+  1. Cambia entre las 3 subpestañas (`1`): **Sesiones** (en vista **Listado** o **Calendario**), **Ejercicios** y **Métricas**. En **Sesiones** puedes eliminar una sesión completada con confirmación previa (recalculando automáticamente tus récords).
   2. En **Métricas** (`2`) puedes consultar el **Semáforo de Volumen Semanal (RP)** por grupo muscular: **MV** (Mantenimiento), **MEV** (Mínimo Efectivo), **MAV** (Óptimo) y **MRV** (Máximo Recuperable). Las series `W` de calentamiento se excluyen automáticamente para no distorsionar la fatiga.
-  3. Toca cualquier sesión guardada (`3`) o despliega un ejercicio en **Ejercicios** (así como en la pestaña **Historia** de la ficha del ejercicio o en el historial rápido del entrenamiento activo) para revisar su detalle completo. Cada serie incluye un **icono de notas** (resaltado en **naranja** cuando ya tiene nota guardada y atenuado cuando está vacía) y además **puedes pulsar sobre cualquier fila de serie** para desplegar su **tiempo en serie** y el texto completo de la nota.
+  3. Toca cualquier sesión guardada (`3`) o despliega un ejercicio en **Ejercicios** (así como en **Historial del ejercicio** dentro del entrenamiento activo o en la ficha técnica del ejercicio) para revisar su detalle completo con una tabla unificada. Cada serie incluye un **icono de notas** (resaltado en **naranja** cuando ya tiene nota guardada y atenuado cuando está vacía) y **puedes pulsar sobre cualquier fila de serie** para desplegar su **tiempo en serie**, tipo de serie y el texto completo de la nota.
 
 <p align="center">
   <img src="assets/mockup_estadisticas.png" alt="Pestaña Estadísticas con filtros y gráficas" width="260" />
@@ -195,7 +196,7 @@ Al tocar el peso o las repeticiones en la tabla de series se abre siempre el **T
   1. Usa el buscador superior para encontrar ejercicios por nombre o material (funciona tanto en español como en inglés).
   2. Toca el filtro ![Favorito](assets/icons/ic_favorito.svg) **Favoritos** para ver al instante tus ejercicios marcados con estrella, o filtra por grupo muscular.
   3. Pulsa el botón **`+`** inferior derecho para crear un ejercicio personalizado (hasta 10 en Free, ilimitados en Pro).
-  4. Toca cualquier ejercicio para abrir su **ficha técnica**: incluye **3 estilos de imagen** (*Foto Real*, *Anatomía Muscular* e *Infografía Técnica*), instrucciones paso a paso, notas de ajuste de máquina, incremento de peso por defecto (`1`, `1.25`, `2`, `2.5`, `5` o personalizado) y su historial de marcas.
+  4. Toca cualquier ejercicio para abrir su **ficha técnica**: incluye **3 estilos de imagen** (*Foto Real*, *Anatomía Muscular* e *Infografía Técnica*), instrucciones paso a paso, notas de ajuste de máquina, incremento de peso **`Por defecto:`** (`1`, `1.25`, `2`, `2.5`, `5` o personalizado) y su historial de marcas.
 
 ![Pestaña Ejercicios con filtro Favoritos](assets/screen_ejercicios_favoritos.jpg)
 
@@ -209,17 +210,17 @@ En la pestaña ![Ajustes](assets/icons/ic_ajustes.svg) **Ajustes** (*Configuraci
 | :--- | :--- |
 | **Apariencia** | Alternar entre tema **Oscuro** y **Claro**, y activar o desactivar el **Cambio automático día/noche**. |
 | **Idioma** | Elegir entre **Predeterminado del sistema**, **Español** o **English** al instante, sin reiniciar la app. |
-| **Temporizadores** | Activar el **inicio automático del descanso**, elegir su visualización por defecto (**Bottom sheet** o **Modo minimalista**), fijar la duración base (`30s` a `180s` o un valor personalizado en segundos) y pulsar el **icono de ojo (`👁️`) debajo de cada chip de tiempo** para mostrar u ocultar individualmente cada chip en la barra del temporizador de descanso. |
+| **Temporizadores** | Activar el **inicio automático del descanso**, elegir su visualización por defecto (**Bottom sheet** o **Modo minimalista**), fijar la duración base (`30s` a `180s` o un valor personalizado en segundos), activar/ocultar la **barra "Tiempo en serie"** y elegir su tamaño (**Compacta** o **Minimalista**), y pulsar el **icono de ojo (`👁️`) debajo de cada chip de tiempo** para mostrar u ocultar individualmente cada chip en la barra del temporizador de descanso. |
 | **Alertas** | Activar o silenciar el **sonido** y la **vibración** cuando termina el descanso. |
-| **Entrenamiento** | Elegir vista por defecto (**Lista** o **Carrusel**), tarjetas expandidas al iniciar, **ocultar imágenes al iniciar rutina**, resumen final, barra **"Tiempo en serie"**, precarga automática de la siguiente serie, **Modo serie activa vertical**, atenuación de ejercicios completados y unidad de peso (**`kg`** / **`lb`**). |
+| **Entrenamiento** | Elegir vista por defecto (**Lista** o **Carrusel**), tarjetas expandidas al iniciar, **ocultar imágenes al iniciar rutina**, resumen final, precarga automática de la siguiente serie, **Modo serie activa vertical**, atenuación de ejercicios completados y unidad de peso (**`kg`** / **`lb`**). |
 | **Pantalla e imágenes** | Precarga rápida de imágenes, **Mantener pantalla encendida** *(Pro)* y **Modo inmersivo** (pantalla completa). |
 
 ### Copias de seguridad, privacidad y borrado de datos
 
 * **Copia de seguridad manual (todos los usuarios):**
   1. Ve a *Ajustes → Copia de Seguridad*.
-  2. Pulsa **Exportar** para guardar un archivo de respaldo en tu teléfono o **Compartir** para enviarlo a tu correo o nube personal.
-  3. Para restaurar en el mismo móvil o en otro nuevo, elige el formato (**Automático**, **GymTracker** o **GymRun**) y pulsa **Importar entrenamiento**. Se restaurarán tus rutinas, historial, ajustes y ejercicios favoritos.
+  2. Pulsa **Exportar** para guardar un archivo JSON completo en tu teléfono (incluye entrenamientos, rutinas, orden de ejercicios, ejercicios ocultos, favoritos y todos tus ajustes).
+  3. Para restaurar en el mismo móvil o en otro nuevo, elige el formato (**Automático**, **GymTracker** o **GymRun**) y pulsa **Importar** (situado junto a **Exportar**). Se restaurarán tus rutinas, historial, ajustes y ejercicios favoritos.
 * **Copia de seguridad automática ![Pro](assets/icons/ic_pro.svg) (GymTracker Pro):**
   * Activa la copia silenciosa **tras finalizar cada entrenamiento** y/o con frecuencia periódica (**Diaria** o **Semanal**).
   * Configura cuántas copias conservar (**3**, **5** o **10**; las más antiguas se rotan automáticamente).
@@ -264,7 +265,7 @@ En la pestaña ![Ajustes](assets/icons/ic_ajustes.svg) **Ajustes** (*Configuraci
 | **No oigo ni veo la notificación de descanso cuando bloqueo el móvil.** | Permiso de notificaciones denegado o modo ahorro de batería agresivo. | 1. Abre los Ajustes de Android → *Aplicaciones → GymTracker → Notificaciones* y actívalas.<br>2. En *Ajustes → Alertas* de GymTracker verifica que **Sonido** y **Vibración** estén encendidos.<br>3. En batería de Android, selecciona *Sin restricciones* para GymTracker. |
 | **Al completar una serie con la insignia `S` no arranca el descanso.** | Es el comportamiento esperado de las **Superseries (`S`)**. | Toca la insignia `S` de la serie y cámbiala a **Normal** si quieres que arranque el descanso automático al finalizarla. |
 | **Se me cerró la app a mitad de una rutina, ¿perdí el entrenamiento?** | La app se cerró sin guardar ni descartar la sesión en curso. | No pierdes nada: vuelve a abrir **GymTracker** y aparecerá automáticamente un diálogo de **Entrenamiento en curso** para **Retomar** la sesión conservando tus series, notas, tiempo transcurrido y descanso activo. |
-| **¿Cómo paso mis datos y favoritos a un teléfono nuevo?** | Los datos se guardan solo en tu dispositivo actual. | 1. En el móvil antiguo ve a *Ajustes → Copia de Seguridad* y pulsa **Exportar** o **Compartir**.<br>2. Pasa el archivo al móvil nuevo.<br>3. En el móvil nuevo ve a *Ajustes → Copia de Seguridad* y pulsa **Importar entrenamiento**. |
+| **¿Cómo paso mis datos y favoritos a un teléfono nuevo?** | Los datos se guardan solo en tu dispositivo actual. | 1. En el móvil antiguo ve a *Ajustes → Copia de Seguridad* y pulsa **Exportar**.<br>2. Pasa el archivo JSON al móvil nuevo.<br>3. En el móvil nuevo ve a *Ajustes → Copia de Seguridad* y pulsa **Importar**. |
 | **Compré GymTracker Pro o cambié de móvil y no se activa.** | Google Play aún no ha sincronizado la compra con el nuevo dispositivo. | Asegúrate de tener la misma cuenta de Google en Play Store, abre el diálogo **★ Pro** desde la pantalla **Entrenar** o **Ajustes** y pulsa **Restaurar compras**. |
 
 ---
